@@ -16,7 +16,8 @@ export async function getStaticPaths() {
 
 const { post, posts } = Astro.props;
 const { Content } = await post.render();
-const { title, description, pubDate, updatedDate, pillar } = post.data;
+const { title, description, pubDate, updatedDate, pillar, audience } = post.data;
+const isParent = audience === 'parent';
 
 const path = `/blog/${post.slug}/`;
 const url = new URL(path, Astro.site).href;
@@ -36,7 +37,8 @@ const TIE_IN = {
   'college-list': ['Get a ranked list with a reason for every school', 'Mascot splits schools into reach, target, and safety and explains each fit.', '/college-list-builder/', 'See the list builder'],
   'ai-admissions': ['A coach that asks, not writes', 'Mascot gives feedback and asks questions. It does not write your essay.', '/compare/', 'See how it compares'],
 };
-const tieIn = TIE_IN[pillar] ?? TIE_IN['essay-topic'];
+const PARENT_TIE_IN = ['See what your student shares', 'Make a free parent account, link to your student, and follow their list and essays read-only.', '/parents/', 'See the parent view'];
+const tieIn = isParent ? PARENT_TIE_IN : (TIE_IN[pillar] ?? TIE_IN['essay-topic']);
 
 const schema = {
   '@context': 'https://schema.org',
@@ -127,7 +129,7 @@ const schema = {
   </article>
 
   <CtaBand
-    title="Talk it through with Mascot"
-    subtitle="Mascot builds your profile and college list from a conversation."
+    title={isParent ? 'Get your student started' : 'Talk it through with Mascot'}
+    subtitle={isParent ? "Create an account, then link your student once they're in." : 'Mascot builds your profile and college list from a conversation.'}
   />
 </BaseLayout>

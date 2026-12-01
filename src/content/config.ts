@@ -16,6 +16,8 @@ const blog = defineCollection({
       'timeline',
       'ai-admissions',
     ]),
+    // Parent posts swap the student tie-in and CTA band for parent ones.
+    audience: z.enum(['student', 'parent']).default('student'),
     draft: z.boolean().default(false),
     // Optional, ignored by the templates but accepted so `/blog write` output
     // never breaks the build.
