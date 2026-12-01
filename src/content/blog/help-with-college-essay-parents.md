@@ -126,7 +126,7 @@ If yes, help them say it more clearly. If no, it is your idea, and it stays out 
 
 ## How can you follow the essay without hovering?
 
-Many parents edit because they can't see the essay until the deadline is close, and by then the urge to fix it is strong. Agree early on when you'll read it: once at first draft, once near the end.
+Many parents edit because they can't see the essay until the deadline is close, and by then the urge to fix it is strong. Agree early on when you'll read it: once at first draft, once near the end. For the other forms and dates parents can track, see the [regular decision deadlines checklist](/blog/regular-decision-deadlines-parent-checklist/).
 
 If your student uses Mascot, you can make a free parent account and link to them. You can read their essay drafts, read-only, as long as they leave essay sharing on (a setting they control), so you can follow along without a red pen. [See how the parent view works](/parents/).
 

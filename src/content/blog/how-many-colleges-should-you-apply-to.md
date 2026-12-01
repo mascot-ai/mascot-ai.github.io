@@ -76,7 +76,7 @@ If you finish step 4 at six to ten, you are done. If you are above ten, look for
 
 Early rounds change the order of your work, not the size of your list. If you plan to apply early to one school, your regular-round list still needs its full set of safeties and targets, because an early application can come back as a no or a deferral. Build the whole list before the first deadline so you are not choosing safeties in a hurry after a bad December.
 
-Check each school's own deadlines and whether its early option is binding. The school's admissions page is the source, not a forum thread.
+Check each school's own deadlines and whether its early option is binding. The school's admissions page is the source, not a forum thread. For a week-by-week plan to the January deadlines, parents can use the [regular decision deadlines checklist](/blog/regular-decision-deadlines-parent-checklist/).
 
 ## Checklist: is your number right?
 
