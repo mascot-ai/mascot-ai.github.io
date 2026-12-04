@@ -30,11 +30,11 @@ Here are six examples, read from each college's own admissions pages on December
 | College | Regular decision deadline | What the college says about the rest of the file | Source |
 |---|---|---|---|
 | Harvard | January 1, 11:59 pm in your local time | Counselors may send supporting materials up to a week later if necessary | [Harvard College](https://college.harvard.edu/admissions/apply/first-year-applicants) |
-| Princeton | January 1, 11:59 pm in your local time | The optional arts supplement is due January 8 | [Princeton Admission](https://admission.princeton.edu/apply/first-year-application-dates-deadlines) |
+| Princeton | January 1 | The optional arts supplement is due January 8 | [Princeton Admission](https://admission.princeton.edu/apply/first-year-application-dates-deadlines) |
 | Yale | January 2 | Supplementary materials are due January 9 | [Yale Admissions](https://admissions.yale.edu/timelines) |
 | USC | January 10, 2027 for most programs | Performing arts majors and USC Merit Scholarships had an earlier date, December 1 | [USC Admission](https://admission.usc.edu/apply/first-year-applicants/) |
 | UNC Chapel Hill | January 15 | Only the application and the fee are required by January 15; supporting documents are due February 21 | [UNC Admissions](https://admissions.unc.edu/apply/types-of-applications/first-year/) |
-| Virginia Tech | January 15 | Transcripts and academic records are due January 24 | [Virginia Tech Admissions](https://admissions.vt.edu/) |
+| Virginia Tech | January 15 | Transcripts and academic records are due January 24 | [Virginia Tech Admissions](https://www.vt.edu/admissions/undergraduate/apply/dates-and-deadlines.html) |
 
 The dates run from January 1 to January 15, and what is due on that date is not the same at every school. At UNC, the application and fee are what count on the deadline. At Harvard, the student's own portions are due on January 1 and a counselor has a short grace period for school forms.
 
@@ -88,7 +88,7 @@ The Common App says a fee waiver is "a request to the college to remove the appl
 
 No. The financial aid deadlines are separate from the admission deadlines, and each college sets its own.
 
-For federal aid, the FAFSA for the 2027-28 school year has been open since October 1, 2026. Federal Student Aid says students should not file before that date, and that the federal deadline is June 30, 2028. States and colleges often set earlier dates, and Federal Student Aid notes that missing a state deadline doesn't affect federal eligibility ([Federal Student Aid, FAFSA deadlines](https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines)). The practical rule is to file as soon as your family's tax information is ready, and to check each college's financial aid page for its own date.
+For federal aid, the FAFSA for the 2027-28 school year is open. States and colleges often set their own, earlier dates, so the federal deadline is rarely the one that matters. Check the dates on [Federal Student Aid's FAFSA deadlines page](https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines) and on each college's financial aid page. The practical rule is to file as soon as your family's tax information is ready.
 
 Some colleges also ask for the CSS Profile, which is run by the College Board. On December 1, 2026, the College Board's CSS Profile page said it had "temporarily disabled the CSS Profile system in response to unauthorized activity" ([College Board, CSS Profile](https://cssprofile.collegeboard.org/)). UNC posted a notice that it will not hold affected early action applicants to its December 1 CSS Profile date ([UNC Admissions](https://admissions.unc.edu/)). If any college on your list asks for the CSS Profile, check the College Board page and that college's financial aid office before you assume a deadline. The College Board also says the CSS Profile is free for families who make up to $100,000 a year.
 
